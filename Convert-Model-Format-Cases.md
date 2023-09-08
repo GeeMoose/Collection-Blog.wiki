@@ -4,7 +4,7 @@ This guide explains how you can convert PyTorch models to NCNN models or More.
 - [chaiNNer](https://github.com/chaiNNer-org/chaiNNer)
   - [This .chn file](https://gist.github.com/aaronliu0130/38b996f360dfee86d71130f129920f3a/raw/f06e711e03a4a239e6dc041fadf890a26fdd979a/pth2bin.chn). Right click the link and click "Save link as" and save it wherever you want.
   - If you will force chaiNNer to use system Python, you have to use Python 3.9 due to packages not supporting later versions. Ignore this if you don't know what it means.
-- A model in PyTorch (.pth) format. This guide is for converting PyTorch to NCNN (Upscayl's format) only.
+- A model in PyTorch (.pth) format. This guide is for converting PyTorch to NCNN .
 - A Text Editor
 
 ## Steps
